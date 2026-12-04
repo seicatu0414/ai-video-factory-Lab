@@ -1,0 +1,14 @@
+{
+  "_comment": "AI画像を使う場合の共通スタイル。生成画像は必ず「イメージ」と明示して表示する。",
+  "stylePrompt": "19th century book illustration, copperplate engraving / etching, fine cross-hatching, muted low-saturation sepia ink on aged paper, soft flat shading, calm balanced composition, generous negative space",
+  "negativePrompt": "photorealistic, dramatic cinematic lighting, glossy smooth skin, excessive detail, malformed hands, meaningless ornaments, text, letters, watermark, signature",
+  "compositionVariants": [
+    "wide distant view with low horizon",
+    "single object close-up, centered",
+    "interior scene seen from a doorway",
+    "top-down arrangement of objects on a desk",
+    "small figure seen from behind",
+    "map-like or diagram-like plate"
+  ],
+  "disclaimerLabel": "イメージ"
+}

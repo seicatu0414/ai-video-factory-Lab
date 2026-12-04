@@ -1,0 +1,54 @@
+{
+  "name": "ai-trivia-video-factory",
+  "version": "0.1.0",
+  "private": true,
+  "description": "雑学ドキュメンタリー動画(長尺+Shorts)をローカルで制作するCLI",
+  "type": "module",
+  "engines": {
+    "node": ">=24"
+  },
+  "scripts": {
+    "cli": "tsx src/cli.ts",
+    "topics": "tsx src/cli.ts topics",
+    "research": "tsx src/cli.ts research",
+    "script": "tsx src/cli.ts script",
+    "factcheck": "tsx src/cli.ts factcheck",
+    "assets": "tsx src/cli.ts assets",
+    "audio": "tsx src/cli.ts audio",
+    "render": "tsx src/cli.ts render",
+    "generate": "tsx src/cli.ts generate",
+    "regenerate": "tsx src/cli.ts regenerate",
+    "qa": "tsx src/cli.ts qa",
+    "review": "tsx src/cli.ts review",
+    "thumbnail": "tsx src/cli.ts thumbnail",
+    "thumbnail-result": "tsx src/cli.ts thumbnail-result",
+    "benchmark": "tsx src/cli.ts benchmark",
+    "approve": "tsx src/cli.ts approve",
+    "cost": "tsx src/cli.ts cost",
+    "upload": "tsx src/cli.ts upload",
+    "status": "tsx src/cli.ts status",
+    "doctor": "tsx src/cli.ts doctor",
+    "typecheck": "tsc --noEmit",
+    "test": "vitest run",
+    "test:render": "tsx tests/render.smoke.ts"
+  },
+  "dependencies": {
+    "@anthropic-ai/sdk": "1.14.0",
+    "@fontsource/noto-sans-jp": "5.3.1",
+    "@fontsource/noto-serif-jp": "5.3.1",
+    "@remotion/bundler": "4.0.547",
+    "@remotion/renderer": "4.0.547",
+    "react": "19.3.1",
+    "react-dom": "19.3.1",
+    "remotion": "4.0.547",
+    "zod": "4.6.7"
+  },
+  "devDependencies": {
+    "@types/node": "26.6.7",
+    "@types/react": "19.3.1",
+    "@types/react-dom": "19.3.0",
+    "tsx": "4.23.15",
+    "typescript": "7.0.2",
+    "vitest": "5.1.1"
+  }
+}

@@ -1,0 +1,15 @@
+{
+  "_comment": "scores は 1〜5 の編集者による仮評価(名前の奇妙さ / 物語性 / 長く見られるか / 意外性)。自由に直してよい。",
+  "topics": [
+    { "term": "デッド・キャット・バウンス", "slug": "dead-cat-bounce", "termEn": "Dead cat bounce", "field": "金融", "scores": { "weirdName": 5, "story": 4, "evergreen": 5, "surprise": 4 } },
+    { "term": "ブラック・スワン", "slug": "black-swan", "termEn": "Black swan theory", "field": "哲学・金融", "scores": { "weirdName": 4, "story": 5, "evergreen": 5, "surprise": 4 } },
+    { "term": "落ちてくるナイフ", "slug": "falling-knife", "termEn": "Falling knife", "field": "金融", "scores": { "weirdName": 5, "story": 3, "evergreen": 5, "surprise": 3 } },
+    { "term": "ゾンビプロセス", "slug": "zombie-process", "termEn": "Zombie process", "field": "プログラミング", "scores": { "weirdName": 5, "story": 3, "evergreen": 4, "surprise": 4 } },
+    { "term": "デッドロック", "slug": "deadlock", "termEn": "Deadlock", "field": "プログラミング", "scores": { "weirdName": 3, "story": 3, "evergreen": 5, "surprise": 3 } },
+    { "term": "ブルーオーシャン", "slug": "blue-ocean", "termEn": "Blue Ocean Strategy", "field": "マーケティング", "scores": { "weirdName": 3, "story": 3, "evergreen": 4, "surprise": 2 } },
+    { "term": "キャズム", "slug": "chasm", "termEn": "Crossing the Chasm", "field": "マーケティング", "scores": { "weirdName": 3, "story": 3, "evergreen": 4, "surprise": 3 } },
+    { "term": "カニバリゼーション", "slug": "cannibalization", "termEn": "Cannibalization", "field": "マーケティング", "scores": { "weirdName": 4, "story": 3, "evergreen": 4, "surprise": 3 } },
+    { "term": "ウィドウメーカー", "slug": "widowmaker", "termEn": "Widowmaker", "field": "金融・産業史", "scores": { "weirdName": 5, "story": 4, "evergreen": 4, "surprise": 5 } },
+    { "term": "カオスエンジニアリング", "slug": "chaos-engineering", "termEn": "Chaos engineering", "field": "プログラミング", "scores": { "weirdName": 4, "story": 4, "evergreen": 4, "surprise": 4 } }
+  ]
+}

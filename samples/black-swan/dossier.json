@@ -1,0 +1,135 @@
+{
+  "term": "ブラック・スワン",
+  "termEn": "Black swan theory",
+  "summary": "「黒い白鳥」は、ローマの詩人ユウェナリスの一節に遡るとされる、ありえないことのたとえ。ヨーロッパ人がオーストラリアで実物を目にしたのち、意味は「ありえないと思われたことが覆る」へと移り、現代ではタレブによって予測困難で影響の大きい出来事を指す言葉として広まった。",
+  "claims": [
+    {
+      "id": "C1",
+      "text": "この言い回しの知られている最古の例は、2世紀のローマの詩人ユウェナリスの『風刺詩』第6歌にある「地上ではまれな鳥、黒い白鳥によく似た」という表現とされる。",
+      "status": "fact",
+      "importance": "key",
+      "evidence": [
+        { "sourceId": "S3", "quote": "rara auis in terris nigroque simillima cycno" },
+        { "sourceId": "S2", "quote": "its oldest known occurrence is from the 2nd-century Roman poet Juvenal's characterization in his Satire VI" }
+      ]
+    },
+    {
+      "id": "C2",
+      "text": "原文では、美しく裕福で非の打ちどころのない女性がこの鳥にたとえられ、直後に「すべてがそろった妻に誰が耐えられるのか」と続く。",
+      "status": "fact",
+      "importance": "supporting",
+      "evidence": [
+        { "sourceId": "S3", "quote": "sit formonsa, decens, diues, fecunda" },
+        { "sourceId": "S3", "quote": "quis feret uxorem cui constant omnia?" }
+      ]
+    },
+    {
+      "id": "C3",
+      "text": "ヨーロッパでは記録上の白鳥がすべて白かったため、黒い白鳥は存在しないものと考えられ、16世紀のロンドンでは不可能を意味する言い回しとして一般的だったとされる。",
+      "status": "fact",
+      "importance": "key",
+      "evidence": [
+        { "sourceId": "S2", "quote": "Juvenal's phrase was a common expression in 16th century London as a statement of impossibility." },
+        { "sourceId": "S2", "quote": "all swans must be white because all historical records of swans reported that they had white feathers" }
+      ]
+    },
+    {
+      "id": "C4",
+      "text": "1697年1月、オランダの船長ヴラミングの一行がスワン川をさかのぼり、多数の白鳥を見たことから川をそう名づけた。",
+      "status": "fact",
+      "importance": "key",
+      "evidence": [
+        { "sourceId": "S4", "quote": "On 10 January 1697, de Vlamingh and his crew ventured up the Swan River" },
+        { "sourceId": "S4", "quote": "after the large number of swans they observed there" }
+      ]
+    },
+    {
+      "id": "C5",
+      "text": "ヴラミングの一行を黒い白鳥を見た最初のヨーロッパ人とする記述がある一方、1636年にアントニー・カーンがバーニア島沖で目撃していたという記述もある。",
+      "status": "disputed",
+      "importance": "key",
+      "evidence": [
+        { "sourceId": "S2", "quote": "Dutch explorers led by Willem de Vlamingh became the first Europeans to see black swans" },
+        { "sourceId": "S4", "quote": "in 1636, Dutch mariner Antonie Caen had observed black swans at sea off Bernier Island" }
+      ]
+    },
+    {
+      "id": "C6",
+      "text": "ヴラミングの航海の目的は、行方不明になった船の生存者の捜索だった。",
+      "status": "fact",
+      "importance": "supporting",
+      "evidence": [
+        { "sourceId": "S4", "quote": "The purpose of the mission was to look for survivors of the Ridderschap van Holland" }
+      ]
+    },
+    {
+      "id": "C7",
+      "text": "発見ののち、この言葉は「不可能だと思われていたことが後で覆るかもしれない」という意味合いを帯びるようになった。",
+      "status": "fact",
+      "importance": "supporting",
+      "evidence": [
+        { "sourceId": "S2", "quote": "The term subsequently metamorphosed to connote the idea that a perceived impossibility might later be disproved." }
+      ]
+    },
+    {
+      "id": "C8",
+      "text": "タレブは2001年の著書でブラック・スワンを論じ、2007年の『The Black Swan』でこの比喩を金融市場の外へ広げた。",
+      "status": "fact",
+      "importance": "key",
+      "evidence": [
+        { "sourceId": "S2", "quote": "His 2007 book The Black Swan extended the metaphor to events outside financial markets." }
+      ]
+    },
+    {
+      "id": "C9",
+      "text": "ブラック・スワン理論が指すのは、予想外に起こり、大きな影響を持ち、後知恵でもっともらしく説明されがちな出来事である。",
+      "status": "fact",
+      "importance": "key",
+      "evidence": [
+        { "sourceId": "S2", "quote": "an event that comes as a surprise, has a major effect, and is often inappropriately rationalized after the fact with the benefit of hindsight" }
+      ]
+    },
+    {
+      "id": "C10",
+      "text": "タレブによれば、ある出来事がブラック・スワンかどうかは見る者によって違い、七面鳥には不意打ちでも、肉屋にとってはそうではない。",
+      "status": "fact",
+      "importance": "key",
+      "evidence": [
+        { "sourceId": "S2", "quote": "what may be a Black Swan surprise for a turkey is not a Black Swan surprise to its butcher" }
+      ]
+    },
+    {
+      "id": "C11",
+      "text": "コクチョウは黒い羽と赤いくちばしを持つ大型の水鳥で、主にオーストラリアの南東部と南西部で繁殖する。",
+      "status": "fact",
+      "importance": "supporting",
+      "evidence": [
+        { "sourceId": "S5", "quote": "which breeds mainly in the southeast and southwest regions of Australia" }
+      ]
+    },
+    {
+      "id": "C12",
+      "text": "見たことがないというだけでは、存在しないことの証明にはならない。この言葉の歴史はそう読むことができる。",
+      "status": "interpretation",
+      "importance": "supporting",
+      "evidence": []
+    }
+  ],
+  "storyAngles": [
+    "完璧な妻を皮肉った詩の一行が、二千年後に金融の言葉になるまで",
+    "「ありえない」の代名詞が、実在してしまった日",
+    "同じ出来事でも、七面鳥と肉屋では見え方が違う",
+    "最初の目撃者の物語にさえ、別の記録がある"
+  ],
+  "openQuestions": [
+    "16世紀ロンドンでの用例(具体的な作品名と文章)を一次資料で確認していない",
+    "1636年の目撃は二次的な記述のみで、航海記録の原典を確認していない",
+    "ヴラミング隊の記録の原典(オランダ語)を確認していない",
+    "タレブの著書本文は未確認で、Wikipediaの要約に依拠している"
+  ],
+  "sufficiency": {
+    "longViable": false,
+    "estimatedMinutes": 4,
+    "reason": "出典が5件で、大半がWikipediaに依拠している。各時代の具体的な場面が足りず、引き延ばさずに10分以上の物語にするには、一次資料と専門書の追加調査が必要。"
+  }
+}

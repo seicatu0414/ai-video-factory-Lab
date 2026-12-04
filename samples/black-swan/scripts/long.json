@@ -1,0 +1,219 @@
+{
+  "kind": "long",
+  "sample": true,
+  "term": "ブラック・スワン",
+  "title": "ありえない鳥の名前は、なぜ生まれたのか",
+  "titleCandidates": [
+    "ありえない鳥の名前は、なぜ生まれたのか",
+    "黒い白鳥が「いなかった」ころの話",
+    "ローマの皮肉から始まった、ブラック・スワン"
+  ],
+  "thumbnailText": "いないはずの\n黒い鳥",
+  "summary": "ローマの詩人の皮肉に登場した「黒い白鳥」は、どうして予想できない大事件を指す言葉になったのか。言葉がたどった旅を静かにたどります。(動作確認用サンプル)",
+  "tags": [
+    "雑学",
+    "語源",
+    "歴史",
+    "ブラックスワン",
+    "コクチョウ"
+  ],
+  "storyShape": "一つの言葉の意味が時代ごとに裏返っていく旅",
+  "scenes": [
+    {
+      "id": "opening",
+      "heading": "黒い白鳥",
+      "visual": {
+        "type": "title",
+        "kicker": "言葉の裏にある物語",
+        "word": "ブラック・スワン",
+        "sub": "黒い白鳥",
+        "motif": "swan"
+      },
+      "narration": [
+        {
+          "text": "ブラック・スワン。黒い白鳥という、静かで少し不穏な名前です。",
+          "claimIds": []
+        },
+        {
+          "text": "今では、予想の外からやって来る大きな出来事を指して使われます。",
+          "claimIds": [
+            "C9"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "juvenal",
+      "heading": "ローマの詩",
+      "visual": {
+        "type": "quote",
+        "text": "rara auis in terris nigroque simillima cycno",
+        "attribution": "ユウェナリス『風刺詩』第6歌",
+        "sourceId": "S3"
+      },
+      "narration": [
+        {
+          "text": "知られているかぎり最も古い例は、2世紀のローマの詩人、ユウェナリスの一節だとされます。",
+          "claimIds": [
+            "C1"
+          ]
+        },
+        {
+          "text": "地上ではまれな鳥、黒い白鳥のようなもの。たとえられたのは、非の打ちどころのない女性でした。",
+          "claimIds": [
+            "C1",
+            "C2"
+          ]
+        },
+        {
+          "text": "そして詩はこう続きます。何もかもそろった妻に、いったい誰が耐えられるのか。",
+          "claimIds": [
+            "C2"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "impossible",
+      "visual": {
+        "type": "diagram",
+        "title": "「いない」と考えられた理由",
+        "nodes": [
+          "記録に残る白鳥は白い",
+          "白鳥はすべて白いはず",
+          "黒い白鳥はありえない"
+        ]
+      },
+      "narration": [
+        {
+          "text": "ヨーロッパの記録に登場する白鳥は、どれも白い鳥でした。",
+          "claimIds": [
+            "C3"
+          ]
+        },
+        {
+          "text": "16世紀のロンドンでは、黒い白鳥は「ありえないこと」のたとえだったといわれます。",
+          "claimIds": [
+            "C3"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "swan-river",
+      "heading": "白鳥の川",
+      "visual": {
+        "type": "image",
+        "query": "View of Swan River 1827 Garling",
+        "commonsFile": "File:View of Swan River in 1827 by Garling.png",
+        "caption": "スワン川の風景(1827年。ヴラミングより後の時代の絵)",
+        "motif": "swan"
+      },
+      "narration": [
+        {
+          "text": "1697年の1月、オランダの船長ヴラミングの一行が、オーストラリア西部の川をさかのぼります。",
+          "claimIds": [
+            "C4"
+          ]
+        },
+        {
+          "text": "そこで目にしたたくさんの鳥にちなんで、川はスワン川と名づけられました。",
+          "claimIds": [
+            "C4"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "witnesses",
+      "visual": {
+        "type": "timeline",
+        "title": "言葉と鳥の年表",
+        "events": [
+          {
+            "when": "2世紀",
+            "label": "ローマの風刺詩に登場"
+          },
+          {
+            "when": "1636年",
+            "label": "沖合での目撃という記録"
+          },
+          {
+            "when": "1697年",
+            "label": "ヴラミング隊がスワン川へ"
+          },
+          {
+            "when": "2007年",
+            "label": "タレブの著書"
+          }
+        ]
+      },
+      "narration": [
+        {
+          "text": "ただ、彼らが最初の目撃者だったのかは、記述が分かれています。",
+          "claimIds": [
+            "C5"
+          ]
+        },
+        {
+          "text": "1636年に別のオランダの船乗りが、沖合で黒い白鳥を見ていたという記録もあるそうです。",
+          "claimIds": [
+            "C5"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "taleb",
+      "heading": "現代の意味",
+      "visual": {
+        "type": "diagram",
+        "title": "タレブのいうブラック・スワン",
+        "nodes": [
+          "予想していなかった",
+          "影響がとても大きい",
+          "後から説明がつく気がする"
+        ]
+      },
+      "narration": [
+        {
+          "text": "2007年、ナシーム・タレブは著書『ブラック・スワン』で、このたとえを大きく広げました。",
+          "claimIds": [
+            "C8"
+          ]
+        },
+        {
+          "text": "不意に起こり、世界を揺らし、あとになると当然だったように語られる出来事です。",
+          "claimIds": [
+            "C9"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "closing",
+      "visual": {
+        "type": "image",
+        "query": "black swan engraving Wellcome",
+        "commonsFile": "File:A black swan from Cap de Diemen. Engraving by Perée, ca. 179 Wellcome V0022117.jpg",
+        "caption": "黒い白鳥を描いた版画(1798年ごろ)",
+        "motif": "swan"
+      },
+      "narration": [
+        {
+          "text": "見たことがないものは、いないものとは限りません。",
+          "claimIds": [
+            "C12"
+          ],
+          "pauseAfterSec": 1.0
+        },
+        {
+          "text": "黒い鳥の物語は、そんなことを静かに思い出させてくれるのかもしれません。",
+          "claimIds": [
+            "C12"
+          ]
+        }
+      ]
+    }
+  ]
+}

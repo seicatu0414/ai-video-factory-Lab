@@ -1,0 +1,159 @@
+{
+  "tracks": [
+    {
+      "id": "unanswered",
+      "file": "unanswered.ogg",
+      "title": "Unanswered Questions",
+      "author": "Kevin MacLeod",
+      "source": "Wikimedia Commons",
+      "pageUrl": "https://commons.wikimedia.org/wiki/File:Kevin_MacLeod_-_Unanswered_Questions.ogg",
+      "fileUrl": "https://upload.wikimedia.org/wikipedia/commons/7/77/Kevin_MacLeod_-_Unanswered_Questions.ogg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "license": "CC BY 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/3.0",
+      "creditRequired": true,
+      "creditText": "\"Unanswered Questions\" Kevin MacLeod (incompetech.com)\nLicensed under Creative Commons: By Attribution 3.0\nhttps://creativecommons.org/licenses/by/3.0",
+      "commercialAllowed": true,
+      "retrievedAt": "2026-11-28",
+      "sha256": "cf8d24d34635a3e85467a1168edb8b41392e9610d33a0928b225195bf8abd69c",
+      "evidence": [
+        "Wikimedia Commons のファイルページ(版 1044295533)に CC BY 3.0 の記載。https://commons.wikimedia.org/wiki/File:Kevin_MacLeod_-_Unanswered_Questions.ogg",
+        "同ページの入手元は Free Music Archive の作者ページ",
+        "作者の公式サイトは楽曲を CC BY で提供し、YouTube の収益化利用を認めている(表記は概要欄)。https://incompetech.com/music/royalty-free/faq.html (公式サイトの版は CC BY 4.0)"
+      ],
+      "emotions": [
+        "curiosity",
+        "unease"
+      ],
+      "keywords": [
+        "mystery",
+        "question",
+        "ambient"
+      ],
+      "energy": "low"
+    },
+    {
+      "id": "windswept",
+      "file": "windswept.ogg",
+      "title": "Windswept",
+      "author": "Kevin MacLeod",
+      "source": "Wikimedia Commons",
+      "pageUrl": "https://commons.wikimedia.org/wiki/File:Kevin_MacLeod_-_Windswept.ogg",
+      "fileUrl": "https://upload.wikimedia.org/wikipedia/commons/2/23/Kevin_MacLeod_-_Windswept.ogg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "license": "CC BY 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/3.0",
+      "creditRequired": true,
+      "creditText": "\"Windswept\" Kevin MacLeod (incompetech.com)\nLicensed under Creative Commons: By Attribution 3.0\nhttps://creativecommons.org/licenses/by/3.0",
+      "commercialAllowed": true,
+      "retrievedAt": "2026-11-28",
+      "sha256": "392d4f79aad70e0648b8ca3068f91073939b7b7fb8b9ad50a2e91765478ffacd",
+      "evidence": [
+        "Wikimedia Commons のファイルページ(版 1044294662)に CC BY 3.0 の記載。https://commons.wikimedia.org/wiki/File:Kevin_MacLeod_-_Windswept.ogg",
+        "同ページの入手元は Free Music Archive の作者ページ",
+        "作者の公式サイトは楽曲を CC BY で提供し、YouTube の収益化利用を認めている(表記は概要欄)。https://incompetech.com/music/royalty-free/faq.html (公式サイトの版は CC BY 4.0)"
+      ],
+      "emotions": [
+        "curiosity",
+        "calm"
+      ],
+      "keywords": [
+        "history",
+        "sea",
+        "open"
+      ],
+      "energy": "low"
+    },
+    {
+      "id": "tranquility",
+      "file": "tranquility.ogg",
+      "title": "Tranquility",
+      "author": "Kevin MacLeod",
+      "source": "Wikimedia Commons",
+      "pageUrl": "https://commons.wikimedia.org/wiki/File:Kevin_MacLeod_-_Tranquility.ogg",
+      "fileUrl": "https://upload.wikimedia.org/wikipedia/commons/3/3d/Kevin_MacLeod_-_Tranquility.ogg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "license": "CC BY 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/3.0",
+      "creditRequired": true,
+      "creditText": "\"Tranquility\" Kevin MacLeod (incompetech.com)\nLicensed under Creative Commons: By Attribution 3.0\nhttps://creativecommons.org/licenses/by/3.0",
+      "commercialAllowed": true,
+      "retrievedAt": "2026-11-28",
+      "sha256": "2180a8199ed431e81be274eb7d6672a8a1e54b938ebf8179b9bcf1ec94342220",
+      "evidence": [
+        "Wikimedia Commons のファイルページ(版 1156383258)に CC BY 3.0 の記載。https://commons.wikimedia.org/wiki/File:Kevin_MacLeod_-_Tranquility.ogg",
+        "同ページの入手元は Free Music Archive の作者ページ",
+        "作者の公式サイトは楽曲を CC BY で提供し、YouTube の収益化利用を認めている(表記は概要欄)。https://incompetech.com/music/royalty-free/faq.html (公式サイトの版は CC BY 4.0)"
+      ],
+      "emotions": [
+        "calm",
+        "reflection",
+        "relief"
+      ],
+      "keywords": [
+        "calm",
+        "ambient",
+        "night"
+      ],
+      "energy": "low"
+    },
+    {
+      "id": "passing-time",
+      "file": "passing-time.ogg",
+      "title": "On the Passing of Time",
+      "author": "Kevin MacLeod",
+      "source": "Wikimedia Commons",
+      "pageUrl": "https://commons.wikimedia.org/wiki/File:Kevin_MacLeod_-_On_the_Passing_of_Time.ogg",
+      "fileUrl": "https://upload.wikimedia.org/wikipedia/commons/f/fe/Kevin_MacLeod_-_On_the_Passing_of_Time.ogg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "license": "CC BY 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/3.0",
+      "creditRequired": true,
+      "creditText": "\"On the Passing of Time\" Kevin MacLeod (incompetech.com)\nLicensed under Creative Commons: By Attribution 3.0\nhttps://creativecommons.org/licenses/by/3.0",
+      "commercialAllowed": true,
+      "retrievedAt": "2026-11-28",
+      "sha256": "1edf3b7b7c12fcc3ae4c7e021549518766b62ca20d984cb987dc6003231bce4c",
+      "evidence": [
+        "Wikimedia Commons のファイルページ(版 1044294739)に CC BY 3.0 の記載。https://commons.wikimedia.org/wiki/File:Kevin_MacLeod_-_On_the_Passing_of_Time.ogg",
+        "同ページの入手元は Free Music Archive の作者ページ",
+        "作者の公式サイトは楽曲を CC BY で提供し、YouTube の収益化利用を認めている(表記は概要欄)。https://incompetech.com/music/royalty-free/faq.html (公式サイトの版は CC BY 4.0)"
+      ],
+      "emotions": [
+        "reflection"
+      ],
+      "keywords": [
+        "time",
+        "memory",
+        "night"
+      ],
+      "energy": "low"
+    },
+    {
+      "id": "dark-dyne",
+      "file": "dark-dyne.ogg",
+      "title": "dark-dyne",
+      "author": "John Bartmann",
+      "source": "Wikimedia Commons",
+      "pageUrl": "https://commons.wikimedia.org/wiki/File:John_Bartmann_-_dark-dyne-master.ogg",
+      "fileUrl": "https://upload.wikimedia.org/wikipedia/commons/8/8d/John_Bartmann_-_dark-dyne-master.ogg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "license": "CC0",
+      "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+      "creditRequired": false,
+      "creditText": "\"dark-dyne\" John Bartmann (CC0)\nhttps://commons.wikimedia.org/wiki/File:John_Bartmann_-_dark-dyne-master.ogg",
+      "commercialAllowed": true,
+      "retrievedAt": "2026-11-28",
+      "sha256": "9ef0912b290b4a9d185e28c36a26b6af01c246c417304f76e69429761337b210",
+      "evidence": [
+        "Wikimedia Commons のファイルページ(版 942288723)に CC0 の記載。https://commons.wikimedia.org/wiki/File:John_Bartmann_-_dark-dyne-master.ogg",
+        "同ページの入手元は Free Music Archive の作者ページ"
+      ],
+      "emotions": [
+        "tension",
+        "unease"
+      ],
+      "keywords": [
+        "dark",
+        "ambient",
+        "suspense",
+        "drone"
+      ],
+      "energy": "low"
+    }
+  ]
+}

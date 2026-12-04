@@ -1,0 +1,101 @@
+{
+  "channel": {
+    "name": "",
+    "userAgent": "ai-trivia-video-factory/0.1 (local research tool)"
+  },
+  "video": {
+    "fps": 30,
+    "long": { "width": 1920, "height": 1080 },
+    "short": { "width": 1080, "height": 1920 },
+    "crossfadeSec": 0.8,
+    "leadInSec": 0.6,
+    "sentencePauseSec": 0.45,
+    "scenePauseSec": 0.9,
+    "tailSec": 1.6,
+    "crf": 20,
+    "concurrency": null
+  },
+  "shortsVideo": {
+    "leadInSec": 0.15,
+    "sentencePauseSec": 0.25,
+    "scenePauseSec": 0.45,
+    "tailSec": 0.8,
+    "crossfadeSec": 0.35
+  },
+  "tts": {
+    "provider": "voicevox",
+    "baseUrl": "http://127.0.0.1:50021",
+    "engineDir": "%LOCALAPPDATA%/Programs/VOICEVOX/vv-engine",
+    "autoStart": true,
+    "speakerName": "青山龍星",
+    "styleName": "ノーマル",
+    "speedScale": 0.8,
+    "pace": {
+      "reflective": 0.83,
+      "normal": 0.88,
+      "brisk": 0.91,
+      "reason": "仕様の暫定候補(不穏・余韻 0.80〜0.85、通常 0.85〜0.90、短い説明 0.90〜0.95)の中ほど。試聴による確認は未実施"
+    },
+    "pitchScale": -0.1,
+    "intonationScale": 1.19,
+    "volumeScale": 1.31,
+    "pauseLengthScale": 1.0,
+    "prePhonemeLength": 0.1,
+    "postPhonemeLength": 0.1,
+    "credit": "VOICEVOX:青山龍星",
+    "termsUrl": "https://www.virvoxproject.com/voicevox%E3%81%AE%E5%88%A9%E7%94%A8%E8%A6%8F%E7%B4%84"
+  },
+  "audio": {
+    "sampleRate": 48000,
+    "targetLufs": -16,
+    "peakCeilingDb": -1.5,
+    "bgm": {
+      "enabled": true,
+      "file": null,
+      "levelBelowVoiceDb": 22,
+      "chapters": { "levelBelowVoiceDb": 13, "duckDb": 4, "crossfadeSec": 4 },
+      "library": "assets/bgm/library.json"
+    }
+  },
+  "llm": {
+    "provider": "manual",
+    "model": "claude-opus-5-5",
+    "effort": "high",
+    "maxOutputTokens": 32000
+  },
+  "research": {
+    "provider": "wikipedia",
+    "maxSourceChars": 24000,
+    "claudeWebMaxSearches": 8
+  },
+  "assets": {
+    "provider": "commons",
+    "allowShareAlike": false,
+    "minWidth": 900
+  },
+  "budget": {
+    "perSetUsd": 3,
+    "monthlyUsd": 20
+  },
+  "pricing": {
+    "asOf": "2026-11-25",
+    "source": "https://platform.claude.com/docs/en/about-claude/pricing",
+    "webSearchUsdPer1000": 10,
+    "models": {
+      "claude-opus-5-5": { "input": 4, "output": 20, "cacheWrite": 5, "cacheRead": 0.2 },
+      "claude-sonnet-5-5": { "input": 2, "output": 10, "cacheWrite": 2.5, "cacheRead": 0.1 },
+      "claude-haiku-5-5": { "input": 0.5, "output": 2.5, "cacheWrite": 0.625, "cacheRead": 0.05 },
+      "claude-opus-4-8": { "input": 5, "output": 25, "cacheWrite": 6.25, "cacheRead": 0.5 }
+    }
+  },
+  "quality": {
+    "charsPerMinute": 310,
+    "longMinSec": 600,
+    "longMaxSec": 1200,
+    "shortMinSec": 25,
+    "shortMaxSec": 62,
+    "maxSceneSec": 35,
+    "similarityWarn": 0.25,
+    "maxSilenceSec": 2.6
+  }
+}

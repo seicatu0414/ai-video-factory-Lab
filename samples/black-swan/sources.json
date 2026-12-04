@@ -1,0 +1,54 @@
+{
+  "sources": [
+    {
+      "url": "https://ja.wikipedia.org/wiki/%E3%83%96%E3%83%A9%E3%83%83%E3%82%AF%E3%83%BB%E3%82%B9%E3%83%AF%E3%83%B3%E7%90%86%E8%AB%96",
+      "title": "ブラック・スワン理論 (ja.wikipedia)",
+      "publisher": "Wikipedia contributors",
+      "kind": "tertiary",
+      "accessedAt": "2026-11-25T03:10:28.345Z",
+      "id": "S1",
+      "textFile": "sources/S1.txt",
+      "license": "CC BY-SA 4.0"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Black_swan_theory",
+      "title": "Black swan theory (en.wikipedia)",
+      "publisher": "Wikipedia contributors",
+      "kind": "tertiary",
+      "accessedAt": "2026-11-25T03:10:28.345Z",
+      "id": "S2",
+      "textFile": "sources/S2.txt",
+      "license": "CC BY-SA 4.0"
+    },
+    {
+      "url": "https://www.thelatinlibrary.com/juvenal/6.shtml",
+      "title": "Juvenal VI",
+      "publisher": "www.thelatinlibrary.com",
+      "kind": "primary",
+      "accessedAt": "2026-11-25T03:10:29.177Z",
+      "id": "S3",
+      "textFile": "sources/S3.txt",
+      "license": "原典(ラテン語)はパブリックドメイン。掲載ページからの抜粋"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Willem_de_Vlamingh",
+      "title": "Willem de Vlamingh - Wikipedia",
+      "publisher": "en.wikipedia.org",
+      "kind": "tertiary",
+      "accessedAt": "2026-11-25T03:10:29.365Z",
+      "id": "S4",
+      "textFile": "sources/S4.txt",
+      "license": "CC BY-SA 4.0"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Black_swan",
+      "title": "Black swan - Wikipedia",
+      "publisher": "en.wikipedia.org",
+      "kind": "tertiary",
+      "accessedAt": "2026-11-25T03:10:29.529Z",
+      "id": "S5",
+      "textFile": "sources/S5.txt",
+      "license": "CC BY-SA 4.0"
+    }
+  ]
+}

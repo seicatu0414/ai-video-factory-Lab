@@ -1,0 +1,115 @@
+{
+  "kind": "short",
+  "sample": true,
+  "term": "ブラック・スワン",
+  "title": "黒い白鳥は「ありえない」の意味だった",
+  "titleCandidates": [
+    "黒い白鳥は「ありえない」の意味だった",
+    "探していたのは生存者、出会ったのは黒い鳥"
+  ],
+  "thumbnailText": "ありえない\n鳥がいた",
+  "summary": "ありえないことのたとえだった黒い白鳥と、1697年のオランダの航海の話。(動作確認用サンプル)",
+  "tags": [
+    "雑学",
+    "語源",
+    "Shorts"
+  ],
+  "storyShape": "思い込みと実物の出会い",
+  "scenes": [
+    {
+      "id": "hook",
+      "visual": {
+        "type": "title",
+        "kicker": "昔のヨーロッパで",
+        "word": "黒い白鳥",
+        "sub": "＝ ありえないもの",
+        "motif": "swan"
+      },
+      "narration": [
+        {
+          "text": "黒い白鳥は、「ありえない」という意味でした。",
+          "claimIds": [
+            "C3"
+          ]
+        },
+        {
+          "text": "記録にある白鳥は、すべて白かったからだといわれます。",
+          "claimIds": [
+            "C3"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "voyage",
+      "visual": {
+        "type": "timeline",
+        "title": "1697年の航海",
+        "events": [
+          {
+            "when": "目的",
+            "label": "消えた船の生存者を探す"
+          },
+          {
+            "when": "1月",
+            "label": "オーストラリア西部の川へ"
+          },
+          {
+            "when": "命名",
+            "label": "スワン川"
+          }
+        ]
+      },
+      "narration": [
+        {
+          "text": "ところが1697年、行方不明の船を探していたオランダの一行が、西オーストラリアの川に入ります。",
+          "claimIds": [
+            "C4",
+            "C6"
+          ]
+        },
+        {
+          "text": "たくさんの鳥にちなんで、そこはスワン川と呼ばれることになりました。",
+          "claimIds": [
+            "C4"
+          ]
+        },
+        {
+          "text": "ありえないはずの鳥は、南の水辺を、ごく普通に泳いでいたことになります。",
+          "claimIds": [
+            "C3",
+            "C4"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "outro",
+      "visual": {
+        "type": "image",
+        "query": "black swan engraving Wellcome",
+        "commonsFile": "File:A black swan from Cap de Diemen. Engraving by Perée, ca. 179 Wellcome V0022117.jpg",
+        "caption": "最初に見たのは、誰なのか",
+        "motif": "swan"
+      },
+      "narration": [
+        {
+          "text": "それ以来この言葉は、思い込みが覆ることを指すようになったとされます。",
+          "claimIds": [
+            "C7"
+          ]
+        },
+        {
+          "text": "ただし、最初の目撃者をめぐっては、別の記録もあるようです。",
+          "claimIds": [
+            "C5"
+          ]
+        },
+        {
+          "text": "その話は、長いほうの動画で。",
+          "claimIds": []
+        }
+      ]
+    }
+  ]
+}

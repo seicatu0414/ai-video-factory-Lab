@@ -1,0 +1,15 @@
+node_modules/
+output/
+data/
+.env
+.env.*
+!.env.example
+*.log
+.remotion/
+client_secret*.json
+token*.json
+assets/bgm/*.ogg
+assets/bgm/*.wav
+assets/bgm/*.mp3
+config/local.json
+config/machine.json

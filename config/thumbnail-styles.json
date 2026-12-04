@@ -1,0 +1,24 @@
+{
+  "note": "チャンネルごとのトーン仮説と画像スタイル。実験の流れ(src/pipeline/thumbnails.ts)とは分けて持つ",
+  "phase": 1,
+  "axis": "thumbnail_tone",
+  "provisional": "formal",
+  "provisionalReason": "公開前の仮採用。本編の画風に近いため選んだもので、実験の結果ではない",
+  "hype": ["必ず", "絶対", "確実", "100%", "儲か", "稼げ", "爆益", "衝撃", "暴露", "裏側全部", "知らないと損", "消される", "ヤバ", "閲覧注意"],
+  "casual": {
+    "tone": "極端にカジュアル",
+    "hypothesis": "大きな短い言葉と驚いた表情は、一瞬で内容と驚きが伝わり、広い層に届く",
+    "background": ["#ffe03d", "#ff7a1a"],
+    "headline": "#ffffff",
+    "stroke": "#17110a",
+    "accent": "#e0241b"
+  },
+  "formal": {
+    "tone": "極端にお堅い",
+    "hypothesis": "教養ドキュメンタリーの装丁のような落ち着きは、知的な信頼感を求める層に届く",
+    "background": ["#1b1612", "#060505"],
+    "headline": "#f4ead2",
+    "stroke": "#060505",
+    "accent": "#c9a15a"
+  }
+}
