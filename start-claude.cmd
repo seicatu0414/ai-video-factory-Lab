@@ -5,8 +5,12 @@ rem Windows CMD launcher (works from PowerShell or cmd.exe without .ps1 executio
 rem Both repositories must be siblings under the same parent directory.
 set "IMPLEMENTATION=%~dp0"
 for %%I in ("%IMPLEMENTATION%.") do set "IMPLEMENTATION=%%~fI"
-for %%I in ("%IMPLEMENTATION%\..\ai-trivia-video-factory") do set "SPECIFICATION=%%~fI"
+for %%I in ("%IMPLEMENTATION%\..\ai-trivia-video-factory-lab") do set "SPECIFICATION=%%~fI"
 set "SPEC_INSTRUCTIONS=%SPECIFICATION%\CLAUDE.md"
+if not exist "%SPECIFICATION%\docs\lab\requirements.md" (
+    >&2 echo ERROR: Lab specification marker missing.
+    exit /b 2
+)
 
 if not exist "%SPEC_INSTRUCTIONS%" (
     >&2 echo ERROR: Missing specification CLAUDE.md: "%SPEC_INSTRUCTIONS%"

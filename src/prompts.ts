@@ -31,22 +31,21 @@ export function dossierPrompt(term: string, termEn: string | undefined): string 
 - evidence.quote は該当する資料の本文から、一字一句そのまま抜き出してください(翻訳・要約・省略記号は不可)。機械的に照合します。
 - 資料で確認できないことは claims に入れず、openQuestions に書いてください。記憶で補わないでください。
 - 俗説は status を folk、見解が分かれるものは disputed、あなたの読み解きは interpretation にします。
-- storyAngles には、この用語ならではの物語の切り口を3つ以上挙げてください。
+- storyAngles には、この用語ならではの物語の切り口を必要な範囲で挙げてください。
 - sufficiency では、水増しせずに10分以上の物語が作れるかを正直に判定してください。足りなければ longViable を false にします。`;
 }
 
 export function longPrompt(config: Config, dossier: Dossier, pastShapes: string[]): string {
-  const min = Math.round((config.quality.longMinSec / 60) * config.quality.charsPerMinute);
   const target = Math.round(Math.min(dossier.sufficiency.estimatedMinutes, 18) * config.quality.charsPerMinute);
   return `次の調査資料から、長尺動画(横型)の台本を作成してください。kind は "long" です。
 
-- ナレーションは合計 ${min} 字以上を目安に、素材の量に見合う約 ${target} 字。素材が尽きたら短く終えてください。
-- 1シーンは2〜4文、画面1枚で35秒以内。シーンの切り替えは話の区切りに合わせます。
-- 日付と数値を詰め込まず、短く言い切ります。各シーンに pace(reflective / normal / brisk)を指定します。
+- ナレーションは素材の量に見合う約 ${target} 字を参考にします。素材が尽きたら短く終えてください。
+- シーンの長さ・切替は内容に適した形にします。
+- 聞き流しやすく、重要な不確実性を保ちます。pace は必要に応じ指定します。
 - heading は章の変わり目のシーンにだけ付けます(動画のチャプターになります)。
 - scenes[].id は英小文字・数字・ハイフンで一意にします。
 - 事実を含む文には必ず claimIds を付けます。調査資料にない事実を足してはいけません。
-- visual は内容に合わせて選び、同じ種類を3回以上連続させないでください。chart は実データがなければ note に「概念図」と書きます。
+- visual は内容に合わせて選びます。chart は実データがなければ note に「概念図」と書きます。
 - quote の text は evidence.quote の一部をそのまま使います。
 - summary と tags はこの動画固有の内容にします。
 ${pastShapes.length ? `\n過去の動画で使った構成です。これらと違う組み立てにしてください:\n${pastShapes.map((s) => `- ${s}`).join("\n")}\n` : ""}
@@ -60,11 +59,9 @@ export function shortsPrompt(config: Config, dossier: Dossier, long: Script | un
   return `次の調査資料から、Shorts(縦型)の台本を2〜3本作成してください。各 kind は "short" です。
 
 - 1本は ${config.quality.shortMinSec}〜${config.quality.shortMaxSec} 秒(ナレーション ${max} 字以内)。
-- 最初の一文(3秒以内)で興味を引きます。事実に反する煽りは使いません。
+- 自然な導入で興味を引きます。事実に反する煽りは使いません。
 - それぞれ別の切り口で、単体で雑学として完結させます。長尺の文の抜き出しは不可です。
-- 最後は長尺で語る別の話が気になる一言で締めます。
-- 1シーンは1〜2文。画面の文字は短くします。
-- 驚きは一つに絞り、各シーンに pace(normal / brisk)を指定します。
+- 長尺への接点を誠実に作ります。構成、シーンの長さ、語りのテンポは題材に合わせます。
 
 <dossier>
 ${JSON.stringify(dossier, null, 2)}
