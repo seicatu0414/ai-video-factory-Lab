@@ -3,8 +3,11 @@
 $ErrorActionPreference = "Stop"
 
 $implementation = (Resolve-Path -LiteralPath $PSScriptRoot).Path
-$specification = Join-Path (Split-Path $implementation -Parent) "ai-trivia-video-factory"
+$specification = Join-Path (Split-Path $implementation -Parent) "ai-trivia-video-factory-lab"
 $specInstructions = Join-Path $specification "CLAUDE.md"
+if (-not (Test-Path -LiteralPath (Join-Path $specification "docs/lab/requirements.md") -PathType Leaf)) {
+    throw "Lab specification marker missing."
+}
 
 if (-not (Test-Path -LiteralPath $specInstructions -PathType Leaf)) {
     throw "Missing specification instructions: $specInstructions"
