@@ -11,6 +11,7 @@ import type { AssetManifest } from "../domain/schema";
 import type { CompareProps, ContactSheetProps, SceneArt, SegmentProps, ThumbnailProps } from "../shared/video";
 import type { AccentId } from "../shared/accent";
 import { planAccents } from "./accents";
+import { animationGate } from "../quality/animation-gate";
 import { loadAssetManifest, sceneKey } from "./assets";
 import { loadAudio } from "./audio";
 import { run } from "./ffmpeg";
@@ -175,6 +176,8 @@ export class Renderer {
    * 圧縮方式の違う区間は連結できないので、途中からは切り替えない。
    */
   async renderVariant(variant: Variant, options: { force?: boolean; forceScenes?: string[] } = {}): Promise<RenderManifest> {
+    const animationErrors = animationGate(variant).filter((finding) => finding.level === "error");
+    if (animationErrors.length) throw new Error(animationErrors.map((finding) => `[${finding.where}] ${finding.message}`).join("\n"));
     try {
       return await this.renderWith(variant, options);
     } catch (error) {
