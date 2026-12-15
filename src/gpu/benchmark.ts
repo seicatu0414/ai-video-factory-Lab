@@ -111,7 +111,7 @@ export function pickSegments(jobs: Job[], fps: number, heavySec = 40, lightSec =
     }
     return out;
   };
-  return { heavy: take(["scene", "series", "metaphor"], heavySec), light: take(["title", "quote", "image", "keyword"], lightSec) };
+  return { heavy: take(["scene", "series", "metaphor", "storybook"], heavySec), light: take(["title", "quote", "image", "keyword"], lightSec) };
 }
 
 export async function runBenchmark(config: Config, slug: string, options: { runs?: number; log?: (m: string) => void } = {}) {

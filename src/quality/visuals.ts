@@ -1,4 +1,5 @@
 /** 映像設計の確認。数値の裏付け、画面の停滞、文字だけの画面の連続などを調べる。 */
+import { storybookSpec } from "../domain/storybook";
 import { existsSync, readFileSync } from "node:fs";
 import path from "node:path";
 import { projectPaths } from "../core/paths";
@@ -167,6 +168,7 @@ function visualEvents(shot: ReturnType<typeof timedShots>[number], fps: number):
       return { ...base, action: v.reactor.mood, target: "グラフ横の人物", beforeState: "落ち着いて見ている", afterState: MOODS[v.reactor.mood] };
     }
     if (v.type === "metaphor") return { ...base, action: v.actions[i].action, target: v.scene, beforeState: "直前の動作", afterState: v.actions[i].action };
+    if (v.type === "storybook") return { ...base, action: v.actions[i].action, target: v.scene, beforeState: i === 0 ? "場面の開始" : v.actions[i - 1].action, afterState: storybookSpec(v.scene).meaning };
     return { ...base, action: "reveal", target: `${v.type}[${i}]`, beforeState: "非表示", afterState: "表示" };
   });
 }
@@ -212,7 +214,7 @@ export function buildVisualPlan(variant: Variant, timeline: Timeline): VisualPla
       end: round((shot.startFrame + shot.durationFrames) / fps),
       emphasisPoints: shot.emphasis.map((e) => ({ on: e.on, at: round((shot.startFrame + e.frame) / fps) })),
       longestStaticSec: round(gap / fps),
-      layoutId: `${shot.visual.type}/${shot.visual.type === "scene" || shot.visual.type === "metaphor" ? shot.visual.scene : layouts[index]}`,
+      layoutId: `${shot.visual.type}/${shot.visual.type === "scene" || shot.visual.type === "metaphor" || shot.visual.type === "storybook" ? shot.visual.scene : layouts[index]}`,
       labelDensity: labelDensity(shot.visual),
       visualEvents: visualEvents(shot, fps),
       secondaryAnimation:
@@ -337,7 +339,7 @@ export function adoptionReport(variant: Variant, plan: VisualPlanEntry[]) {
 function adoptionFindings(variant: Variant, plan: VisualPlanEntry[]): Finding[] {
   if (variant.script.kind !== "long") return [];
   const r = adoptionReport(variant, plan);
-  const animated = plan.filter((p) => ["metaphor", "scene", "network", "trail"].includes(p.visualType));
+  const animated = plan.filter((p) => ["metaphor", "scene", "storybook", "network", "trail"].includes(p.visualType));
   const sceneCounts = new Map<string, number>();
   for (const p of animated) sceneCounts.set(p.layoutId, (sceneCounts.get(p.layoutId) ?? 0) + 1);
   const repeated = [...sceneCounts].filter(([, count]) => count >= 3);

@@ -18,6 +18,7 @@ import { run } from "./ffmpeg";
 import { shotsOf, timedShots, wordFrame, type Shot } from "./shots";
 import { renderThumbnailPair } from "./thumbnails";
 import { subtitleCues } from "./timeline";
+import { serveStorybookLibrary, storybookStamp } from "./storybookAssets";
 
 export interface RenderManifest {
   variant: string;
@@ -45,10 +46,12 @@ function sourceFiles(dir: string): string[] {
 }
 
 /** 描画コードが変わったら、キャッシュ済みの区間を作り直す。 */
-function rendererVersion(): string {
+function rendererVersion(config?: Config): string {
   const files = ["video", "shared"].flatMap((d) => sourceFiles(path.join(ROOT, "src", d))).sort();
   const remotion = readFileSync(path.join(ROOT, "node_modules", "remotion", "package.json"), "utf8");
-  return hashOf([...files.map(hashFile), hashOf(remotion)]);
+  // 絵本の素材を差し替えたら作り直す
+  const assets = config ? storybookStamp(config) : "";
+  return hashOf([...files.map(hashFile), hashOf(remotion), assets]);
 }
 
 export function shotArt(
@@ -106,6 +109,8 @@ export class Renderer {
         copyFileSync(path.join(projectPaths(this.slug).images, asset.file), target);
       }
       for (const f of this.extraFiles) copyFileSync(f.from, path.join(this.publicDir, f.name));
+      const library = serveStorybookLibrary(this.config, this.publicDir);
+      if (library.linked + library.copied) this.log(`  絵本素材 ${library.linked + library.copied} 件(複製 ${library.copied})`);
       this.log("  描画コードを準備中...");
       return bundle({
         entryPoint: path.join(ROOT, "src", "video", "index.tsx"),
@@ -121,7 +126,7 @@ export class Renderer {
     const { name, script } = variant;
     const { manifest: audio, timeline } = loadAudio(this.slug, variant);
     const assets = loadAssetManifest(this.slug);
-    const version = rendererVersion();
+    const version = rendererVersion(this.config);
     const segmentDir = path.join(projectPaths(this.slug).build, name, "segments");
     const watermark =
       [script.sample ? "サンプル" : "", audio.placeholder ? "仮音声" : ""].filter(Boolean).join("・") || null;
@@ -168,7 +173,7 @@ export class Renderer {
   async still(props: SegmentProps, frame: number, output: string, scale = 1): Promise<void> {
     const serveUrl = await this.serve();
     const composition = await selectComposition({ serveUrl, id: "Segment", inputProps: props });
-    await renderStill({ serveUrl, composition, inputProps: props, frame, output, imageFormat: "jpeg", jpegQuality: 88, scale });
+    await renderStill({ serveUrl, composition, inputProps: props, frame, output, imageFormat: "jpeg", jpegQuality: 88, scale, ...(this.mode.gl === "default" ? {} : { chromiumOptions: { gl: this.mode.gl } }) });
   }
 
   /**
@@ -293,7 +298,7 @@ export class Renderer {
   /** 長尺はA/Bの2案と仮採用の thumbnail.png、Shorts だけの場合は従来の1枚 */
   async renderThumbnail(variant: Variant, options: { force?: boolean } = {}): Promise<string> {
     if (variant.script.kind === "long") {
-      return renderThumbnailPair(this, this.slug, variant, { force: options.force, version: rendererVersion(), log: this.log });
+      return renderThumbnailPair(this, this.slug, variant, { force: options.force, version: rendererVersion(this.config), log: this.log });
     }
     const assets = loadAssetManifest(this.slug);
     const arts = shotsOf(variant).map((shot, i) => shotArt(assets, variant, shot, i));
@@ -309,7 +314,7 @@ export class Renderer {
     const stamp = path.join(projectPaths(this.slug).build, "thumbnail.json");
     const hash = hashOf({
       props,
-      version: rendererVersion(),
+      version: rendererVersion(this.config),
       image: art.image ? hashFile(path.join(projectPaths(this.slug).root, art.image)) : null,
     });
     if (!options.force && existsSync(output) && readJsonIfExists<{ hash: string }>(stamp)?.hash === hash) return output;

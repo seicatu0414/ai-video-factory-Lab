@@ -664,6 +664,7 @@ const Reaction: React.FC<{ mood: "surprise" | "confused" | "worry" | "relief"; f
 export const BeatView: React.FC<{ visual: BeatVisual; frame: number; cues: number[]; reserve?: boolean }> = ({ visual: v, frame, cues, reserve }) => {
   const { width, height } = useVideoConfig();
   const c = makeContext(frame, cues);
+  if (v.type === "storybook") return null;
   if (v.type === "metaphor") return <MetaphorStage scene={v.scene} caption={v.caption} tag={v.tag} frame={frame} cues={cues} />;
   if (v.type === "scene") return <StageView scene={v.scene} caption={v.caption} labels={v.labels} frame={frame} cues={cues} />;
   const note = "note" in v ? v.note : undefined;

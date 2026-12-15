@@ -1,5 +1,5 @@
 /** 長尺のサムネイル2案(極端にカジュアル / 極端にお堅い)と比較シート。絵はすべてコードで描く。 */
-import { AbsoluteFill, Img } from "remotion";
+import { AbsoluteFill, Img, staticFile } from "remotion";
 import { balancedWrap, charLength } from "../../shared/text";
 import type { ThumbnailCompareProps, ThumbnailVariantProps } from "../../shared/video";
 import { Person } from "../metaphor/parts";
@@ -31,6 +31,21 @@ export const ThumbnailCasual: React.FC<ThumbnailVariantProps> = ({ headline, tag
             </text>
           </g>
         ))}
+        {motif === "storybook" && (
+          <g>
+            {/* 借金の風船と、傾いて倒れかけた紙の家 */}
+            <path d="M770 420 Q760 520 800 600" stroke={style.stroke} strokeWidth={6} fill="none" />
+            <ellipse cx={770} cy={330} rx={92} ry={108} fill="#9d4a35" stroke={style.stroke} strokeWidth={10} />
+            <text x={770} y={356} textAnchor="middle" fontFamily={sans} fontWeight={700} fontSize={64} fill="#fff6e6">借金</text>
+            {[
+              [600, 630, -14, "fp_bakery"],
+              [760, 650, 18, "fp_house_a"],
+              [900, 640, -24, "fp_bank"],
+            ].map(([x, y, r, id]) => (
+              <image key={String(id)} href={staticFile(`avf/objects/${id}/cutout.png`)} x={Number(x) - 90} y={Number(y) - 170} width={180} height={180} transform={`rotate(${r} ${x} ${y})`} />
+            ))}
+          </g>
+        )}
         <g transform="translate(1055 748) scale(2.02)">
           <Person mood="surprise" raise={1} shirt="#2f6fd0" />
         </g>
@@ -82,6 +97,12 @@ export const ThumbnailFormal: React.FC<ThumbnailVariantProps> = ({ headline, tag
             <Swan tone={0} />
             <path d="M-130 20q60 -12 120 0t120 0" stroke={style.accent} strokeWidth={1.8} fill="none" />
             <path d="M-90 38q50 -10 100 0t90 0" stroke={style.accent} strokeWidth={1.2} fill="none" opacity={0.6} />
+          </g>
+        )}
+        {motif === "storybook" && (
+          <g>
+            <image href={staticFile("avf/objects/fp_bank/cutout.png")} x={930} y={380} width={250} height={250} opacity={0.92} />
+            <image href={staticFile("avf/objects/fp_musicbox/cutout.png")} x={980} y={150} width={170} height={170} opacity={0.85} />
           </g>
         )}
         {english && (

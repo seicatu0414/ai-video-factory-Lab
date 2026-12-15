@@ -34,10 +34,11 @@ export const Segment: React.FC<SegmentProps> = (props) => {
             top: height * (portrait ? 0.075 : 0.045),
             fontFamily: serif,
             fontSize: 30 * unit,
-            color: colors.inkDim,
+            color: current.visual.type === "storybook" ? "#3f2f22" : colors.inkDim,
             letterSpacing: "0.16em",
             borderLeft: `3px solid ${colors.accent}`,
             paddingLeft: 18 * unit,
+            ...(current.visual.type === "storybook" ? { background: "rgba(244,234,214,0.88)", padding: `${6 * unit}px ${16 * unit}px ${6 * unit}px ${18 * unit}px`, boxShadow: "2px 3px 6px rgba(58,40,24,0.3)" } : {}),
             opacity: props.headingFade === false ? 1 : appear(frame, 6),
           }}
         >

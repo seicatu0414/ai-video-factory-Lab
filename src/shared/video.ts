@@ -62,7 +62,7 @@ export type ThumbnailVariantProps = {
   headline: string;
   tag: string;
   english?: string;
-  motif: "swan" | "chart";
+  motif: "swan" | "chart" | "storybook";
   style: ThumbnailStyle;
   width: number;
   height: number;

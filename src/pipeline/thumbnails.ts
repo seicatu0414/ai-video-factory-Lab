@@ -34,7 +34,7 @@ const StylesSchema = z.object({
 });
 export type ThumbnailStyles = z.infer<typeof StylesSchema>;
 
-const motif = z.enum(["swan", "chart"]);
+const motif = z.enum(["swan", "chart", "storybook"]);
 export const ThumbnailDesignSchema = z.object({
   /** 画面の言葉が本編と合っているかを確かめる語。台本に出てくる言葉を指定する */
   keywords: z.array(z.string().min(2)).min(1),

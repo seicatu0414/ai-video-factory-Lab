@@ -6,6 +6,7 @@
 import { z } from "zod";
 import { ACCENT_CHOICES } from "../shared/accent";
 import { STAGE_IDS } from "./stage";
+import { STORYBOOK_IDS } from "./storybook";
 import { VisualSchema } from "./schema";
 
 /** この言葉が読まれる時に表示する。指定が無ければビートの冒頭に順に出す */
@@ -201,6 +202,18 @@ export const BeatVisualSchema = z.discriminatedUnion("type", [
     /** 画面の言葉を差し替える場合だけ指定する */
     labels: z.array(z.string().max(10)).max(6).optional(),
     actions: z.array(z.object({ action: z.string(), on })).min(2),
+  }),
+  // 飛び出す絵本: 生成した背景の上で、紙人形と小物が言葉に合わせて動く(src/domain/storybook.ts)
+  z.object({
+    type: z.literal("storybook"),
+    scene: z.enum(STORYBOOK_IDS),
+    /** 背景。アセット領域の backgrounds/<asset>。video はその中の動画の役割名(無ければ静止画) */
+    background: z.object({ asset: z.string().regex(/^[a-z0-9_]+$/), video: z.string().regex(/^[a-z0-9_-]+$/).optional() }).optional(),
+    /** 画面の短い見出し。語りの全文は載せない */
+    caption: z.string().max(14).optional(),
+    /** 場面が使う画面の言葉(札・ラベル)。順番は場面の実装で決める */
+    labels: z.array(z.string().max(12)).max(8).optional(),
+    actions: z.array(z.object({ action: z.string(), on })).min(1),
   }),
   // 変形: ある時点から先が分かれ、後で一つに定まる
   z.object({

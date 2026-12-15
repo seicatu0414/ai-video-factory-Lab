@@ -39,6 +39,7 @@ function elementTargets(v: AnyVisual): CueTarget[] {
     case "series":
       return [...v.draw, ...v.marks, ...(v.spans ?? []), ...(v.side ?? [])].map((e) => ({ on: e.on }));
     case "metaphor":
+    case "storybook":
       return v.actions.map((a) => ({ on: a.on }));
     case "fork":
       return [...v.futures.map((f) => ({ on: f.on })), ...(v.resolve ? [{ on: v.resolve.on }] : [])];
@@ -76,6 +77,8 @@ export function visualTexts(v: AnyVisual): string[] {
       return list(v.title, ...v.marks.map((m) => m.label), ...(v.spans ?? []).map((s) => s.label), ...(v.side ?? []).flatMap((s) => [s.value, s.label]));
     case "metaphor":
       return list(v.caption);
+    case "storybook":
+      return list(v.caption, ...(v.labels ?? []));
     case "fork":
       return list(v.title, v.nowLabel, ...v.futures.map((f) => f.label), v.resolve?.label);
     case "perspectives":
@@ -128,6 +131,8 @@ export function direction(v: AnyVisual): { template: Template; layout: Layout; e
     case "sketch":
     case "chart":
       return of("data_animation", "center-focus", "conceptual");
+    case "storybook":
+      return of("metaphor_animation", "illustration-with-caption", "metaphor");
     case "metaphor":
       // 資料映像や実データと区別して記録する
       return of("metaphor_animation", "illustration-with-caption", "metaphor");

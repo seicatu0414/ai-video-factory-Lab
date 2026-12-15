@@ -3,6 +3,7 @@ import type { Variant } from "../domain/project";
 import { cueTargets, type AnyVisual } from "../shared/beats";
 import { METAPHOR_ACTIONS, type Beat } from "../domain/beats";
 import { stageSpec } from "../domain/stage";
+import { storybookSpec } from "../domain/storybook";
 import type { TimedScene, Timeline } from "./timeline";
 
 export interface Shot {
@@ -87,6 +88,13 @@ export function designProblems(variant: Variant): string[] {
       const labels = shot.visual.labels;
       const count = stageSpec(shot.visual.scene).labels.length;
       if (labels && labels.length !== count) problems.push(`${shot.key}: 画面の言葉は ${count} 個指定してください`);
+    }
+    if (shot.visual.type === "storybook") {
+      const expected = storybookSpec(shot.visual.scene).actions;
+      if (shot.visual.actions.map((a) => a.action).join() !== expected.join()) {
+        problems.push(`${shot.key}: ${shot.visual.scene} の動作は ${expected.join(" → ")} の順で指定してください`);
+      }
+      if (shot.visual.actions.length > 1 && !shot.visual.actions.slice(1).some((a) => a.on)) problems.push(`${shot.key}: 動作を起こす言葉(on)がありません`);
     }
     if (shot.visual.type === "document") {
       const { excerpt, highlights } = shot.visual;

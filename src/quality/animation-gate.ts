@@ -7,7 +7,7 @@ export function animationGate(variant: Variant): Finding[] {
   if (variant.script.sample) return [];
   const shots = shotsOf(variant);
   const animated = shots.filter(({ visual }) =>
-    (visual.type === "scene" || visual.type === "metaphor") &&
+    (visual.type === "scene" || visual.type === "metaphor" || visual.type === "storybook") &&
     visual.actions.length >= 2 &&
     visual.actions.some((action) => Boolean(action.on))
   );
