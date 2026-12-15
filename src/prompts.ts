@@ -45,7 +45,7 @@ export function longPrompt(config: Config, dossier: Dossier, pastShapes: string[
 - heading は章の変わり目のシーンにだけ付けます(動画のチャプターになります)。
 - scenes[].id は英小文字・数字・ハイフンで一意にします。
 - 事実を含む文には必ず claimIds を付けます。調査資料にない事実を足してはいけません。
-- visual は内容に合わせて選びます。chart は実データがなければ note に「概念図」と書きます。
+- visual は現行スキーマ互換の下絵として選び、主要概念を後段の比喩・出来事アニメで表現できる語りにします。文字やカードの読み上げを主軸にしません。chart は実データがなければ note に「概念図」と書きます。
 - quote の text は evidence.quote の一部をそのまま使います。
 - summary と tags はこの動画固有の内容にします。
 ${pastShapes.length ? `\n過去の動画で使った構成です。これらと違う組み立てにしてください:\n${pastShapes.map((s) => `- ${s}`).join("\n")}\n` : ""}
@@ -61,7 +61,7 @@ export function shortsPrompt(config: Config, dossier: Dossier, long: Script | un
 - 1本は ${config.quality.shortMinSec}〜${config.quality.shortMaxSec} 秒(ナレーション ${max} 字以内)。
 - 自然な導入で興味を引きます。事実に反する煽りは使いません。
 - それぞれ別の切り口で、単体で雑学として完結させます。長尺の文の抜き出しは不可です。
-- 長尺への接点を誠実に作ります。構成、シーンの長さ、語りのテンポは題材に合わせます。
+- 長尺への接点を誠実に作ります。構成、シーンの長さ、語りのテンポは題材に合わせます。比喩や出来事のアニメで核心を直感的に体験できる台本にします。
 
 <dossier>
 ${JSON.stringify(dossier, null, 2)}

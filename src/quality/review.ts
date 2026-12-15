@@ -106,7 +106,7 @@ export async function runReview(config: Config, slug: string, beforeSlug: string
         screens: visuals.length,
         box: visuals.filter(isBoxVisual).length,
         boxRun: longestBoxRun(visuals),
-        scenes: visuals.filter((v) => v.type === "scene" || v.type === "metaphor").length,
+        scenes: visuals.filter((v) => v.type === "scene" || v.type === "metaphor" || v.type === "storybook").length,
         characters: Math.round(visuals.reduce((a, v) => a + labelDensity(v).characters, 0) / visuals.length),
         longest: Math.max(...visuals.map((v) => labelDensity(v).longest)),
         loops: entries.filter((e) => e.accent?.id).length,

@@ -1,3 +1,4 @@
+import { StorybookView } from "./storybook/StorybookView";
 import { createContext, useContext } from "react";
 import { AbsoluteFill, Img, interpolate, staticFile, useVideoConfig } from "remotion";
 import { balancedWrap } from "../shared/text";
@@ -120,6 +121,10 @@ const Content: React.FC<Props> = ({ art, frame, durationFrames }) => {
         </div>
       </Stage>
     );
+  }
+
+  if (v.type === "storybook") {
+    return <StorybookView scene={v.scene} background={v.background} caption={v.caption} labels={v.labels} frame={frame} cues={art.cues ?? []} />;
   }
 
   switch (v.type) {

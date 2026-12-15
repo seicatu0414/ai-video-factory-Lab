@@ -9,6 +9,7 @@ import { checkLicenses, loadAssetManifest, sceneKey } from "../pipeline/assets";
 import { timedShots } from "../pipeline/shots";
 import { musicDesignHash } from "../pipeline/music";
 import { checkListening } from "./listening";
+import { animationGate } from "./animation-gate";
 import { checkThumbnails } from "../pipeline/thumbnails";
 import { checkComposition, measureScreens, screenFindings } from "./screens";
 import { accentFindings, accentReport, adoptionReport, buildVisualPlan, checkDesign, checkPacing, visualPlanFile, type VisualPlanEntry } from "./visuals";
@@ -165,6 +166,7 @@ export async function runQa(
   for (const variant of variants) {
     findings.push(...checkScript(config, variant, dossier));
     findings.push(...checkListening(variant));
+    findings.push(...animationGate(variant));
     const design = checkDesign(variant, dossier, sources, p.root);
     findings.push(...design);
     if (design.some((f) => f.level === "error")) continue;

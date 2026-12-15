@@ -26,7 +26,7 @@ export const MIN_CHANGE = 0.004;
 const SIZE = { width: 384, height: 216 };
 /** 字幕より上、見出しより下の主映像の範囲(画面の高さに対する割合) */
 const REGION = { top: 0.15, bottom: 0.722, changeBottom: 0.755 };
-const DIAGRAMS = new Set(["chrono", "relation", "bars", "series", "units", "table", "sketch", "fork", "perspectives", "scene", "metaphor", "document"]);
+const DIAGRAMS = new Set(["chrono", "relation", "bars", "series", "units", "table", "sketch", "fork", "perspectives", "scene", "metaphor", "document", "storybook"]);
 
 /** 図中の短い言葉。見出し、注記、資料の原文と識別情報は含めない */
 export function labelTexts(v: AnyVisual): string[] {

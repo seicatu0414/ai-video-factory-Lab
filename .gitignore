@@ -13,3 +13,8 @@ assets/bgm/*.wav
 assets/bgm/*.mp3
 config/local.json
 config/machine.json
+
+# AI-Video-Factory local settings and caches
+tools/asset-factory/config.local.json
+__pycache__/
+*.pyc

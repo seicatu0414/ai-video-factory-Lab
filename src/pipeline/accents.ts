@@ -11,7 +11,7 @@ export interface AccentPlan {
 }
 
 /** 長尺の図解・アニメは主役が画面いっぱいなので、別の小物は重ねない */
-const MAIN_VISUALS = new Set(["chrono", "relation", "bars", "series", "units", "table", "sketch", "fork", "perspectives", "scene"]);
+const MAIN_VISUALS = new Set(["chrono", "relation", "bars", "series", "units", "table", "sketch", "fork", "perspectives", "scene", "storybook"]);
 
 export function planAccents(variant: Variant, shots: Shot[]): AccentPlan[] {
   const out: AccentPlan[] = [];

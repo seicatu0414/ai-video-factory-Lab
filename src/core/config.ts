@@ -100,6 +100,8 @@ export const ConfigSchema = z.object({
     webSearchUsdPer1000: z.number(),
     models: z.record(z.string(), price),
   }),
+  /** 飛び出す絵本の素材。assetRoot は環境変数 AVF_ASSET_ROOT が優先。どちらも無ければ storybook の場面は描けない */
+  storybook: z.object({ assetRoot: z.string().nullable().default(null) }).default({ assetRoot: null }),
   quality: z.object({
     charsPerMinute: z.number(),
     longMinSec: z.number(),

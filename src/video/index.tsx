@@ -4,6 +4,7 @@ import { Compare } from "./Compare";
 import { ThumbnailCasual, ThumbnailCompare, ThumbnailFormal } from "./thumbnail/Thumbnails";
 import { Segment } from "./Segment";
 import { ContactSheet, Thumbnail } from "./Stills";
+import { StyleTest, type StyleTestProps } from "./storybook/v2/StyleTest";
 
 const emptyArt = {
   visual: { type: "illustration" as const, motif: "water" as const },
@@ -28,8 +29,16 @@ const segmentDefaults: SegmentProps = {
   watermark: null,
 };
 
+const styleTestDefaults: StyleTestProps = {
+  mode: "layers",
+  pieces: { house1: "", house2: "", bank: "", tree: "", flatbg: "" },
+  aspects: { house1: 1, house2: 1, bank: 1, tree: 1 },
+};
+
 const Root: React.FC = () => (
   <>
+    {/* 画風の合成テスト用(本編の描画では使わない) */}
+    <Composition id="StyleTest" component={StyleTest} width={1920} height={1080} fps={30} durationInFrames={270} defaultProps={styleTestDefaults} />
     <Composition
       id="Segment"
       component={Segment}
